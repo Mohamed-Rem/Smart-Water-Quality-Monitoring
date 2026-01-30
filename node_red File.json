@@ -1,0 +1,1342 @@
+[
+    {
+        "id": "63febb3df6796a45",
+        "type": "ui_chart",
+        "z": "8770ec772fee35ef",
+        "name": "Temperature",
+        "group": "91171f0d.436b4",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "label": "Historique de la température",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "50",
+        "removeOlder": 1,
+        "removeOlderPoints": "1000",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 810,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2ac09c143f7bcafe",
+        "type": "ui_gauge",
+        "z": "8770ec772fee35ef",
+        "name": "Turbidity",
+        "group": "bd892d58.1aada",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Temps réel de la turbidité",
+        "label": "NTU",
+        "format": "{{value}}",
+        "min": "0",
+        "max": "5",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 800,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "31c21c67eb4c33b9",
+        "type": "ui_gauge",
+        "z": "8770ec772fee35ef",
+        "name": "Temperature",
+        "group": "91171f0d.436b4",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Temps réel de la température",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": "0",
+        "max": "50",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 810,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "6499d66e5c212be8",
+        "type": "ui_chart",
+        "z": "8770ec772fee35ef",
+        "name": "pH",
+        "group": "6fa65f58.e3c1a",
+        "order": 2,
+        "width": 6,
+        "height": 4,
+        "label": "Historique du pH",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "0",
+        "ymax": "14",
+        "removeOlder": 1,
+        "removeOlderPoints": "1000",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 790,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "636354f0b1d50e46",
+        "type": "ui_gauge",
+        "z": "8770ec772fee35ef",
+        "name": "pH",
+        "group": "6fa65f58.e3c1a",
+        "order": 4,
+        "width": 6,
+        "height": 4,
+        "gtype": "gage",
+        "title": "Temps réel pH",
+        "label": "",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "14",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 790,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "4561c2482743b5ac",
+        "type": "ui_gauge",
+        "z": "8770ec772fee35ef",
+        "name": "TDS",
+        "group": "b87fd63d.e2a778",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Temps réel du TDS",
+        "label": "ppm",
+        "format": "{{value}}",
+        "min": "0",
+        "max": "1000",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 790,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "156db4e9dd1e92ca",
+        "type": "ui_chart",
+        "z": "8770ec772fee35ef",
+        "name": "Turbidity",
+        "group": "bd892d58.1aada",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "label": "Historique de la Turbidité",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "5",
+        "removeOlder": 1,
+        "removeOlderPoints": "500",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#0d69ab",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#700f0f",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 800,
+        "y": 620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ef411846f3cc171f",
+        "type": "ui_chart",
+        "z": "8770ec772fee35ef",
+        "name": "Historique du TDS",
+        "group": "b87fd63d.e2a778",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "label": "Historique du TDS",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "1000",
+        "removeOlder": 1,
+        "removeOlderPoints": "1000",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#990f0f",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 830,
+        "y": 480,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "9e70149cc117c682",
+        "type": "ui_form",
+        "z": "8770ec772fee35ef",
+        "name": "Système de recommandation pour la pisciculture",
+        "label": "",
+        "group": "93354564e9137320",
+        "order": 1,
+        "width": 12,
+        "height": 1,
+        "options": [
+            {
+                "label": "pH minimal",
+                "value": "pH_min",
+                "type": "number",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "pH maximal",
+                "value": "pH_max",
+                "type": "number",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Température minimale",
+                "value": "temp_min",
+                "type": "number",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Température maximale",
+                "value": "temp_max",
+                "type": "number",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Turbidité minimale",
+                "value": "turb_min",
+                "type": "number",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Turbidité maximale",
+                "value": "turb_max",
+                "type": "number",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Tds minimale",
+                "value": "tds_min",
+                "type": "number",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Tds maximale",
+                "value": "tds_max",
+                "type": "number",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Mode Classification",
+                "value": "classification",
+                "type": "checkbox",
+                "required": false,
+                "rows": null
+            },
+            {
+                "label": "Mode Regression",
+                "value": "regression",
+                "type": "checkbox",
+                "required": false,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "pH_min": "",
+            "pH_max": "",
+            "temp_min": "",
+            "temp_max": "",
+            "turb_min": "",
+            "turb_max": "",
+            "tds_min": "",
+            "tds_max": "",
+            "classification": false,
+            "regression": false
+        },
+        "payload": "",
+        "submit": "Envoyer",
+        "cancel": "Re-initialiser",
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": false,
+        "className": "",
+        "x": 200,
+        "y": 1600,
+        "wires": [
+            [
+                "f2a3cdf8c7744baf"
+            ]
+        ]
+    },
+    {
+        "id": "9dfa3cd635586736",
+        "type": "debug",
+        "z": "8770ec772fee35ef",
+        "name": "form_values_prediction_recommendation_debug",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 990,
+        "y": 1740,
+        "wires": []
+    },
+    {
+        "id": "b5bb11b6b84ef6f8",
+        "type": "function",
+        "z": "8770ec772fee35ef",
+        "name": "Send Email Alert",
+        "func": "// Récupérer les valeurs seuil du contexte de flux\nlet thresholds = {\n    ph_min: flow.get(\"ph_min\"),\n    ph_max: flow.get(\"ph_max\"),\n    temp_min: flow.get(\"temp_min\"),\n    temp_max: flow.get(\"temp_max\"),\n    turbidity_min: flow.get(\"turbidity_min\"),\n    turbidity_max: flow.get(\"turbidity_max\"),\n    tdsppm_min: flow.get(\"tds_min\"),\n    tdsppm_max: flow.get(\"tds_max\")\n};\n\n// Récupérer les valeurs des capteurs du message combiné\nlet sensorValues = {\n    ph: msg.payload.ph,\n    turbidity: msg.payload.turbidity,\n    temperature: msg.payload.temperature,\n    tdsppm: msg.payload.tds\n};\n\n// Comparaison et création du message de sortie\nlet messages = [];\n\nif (sensorValues.pH < thresholds.pH_min || sensorValues.ph > thresholds.ph_max) {\n    messages.push(`Alerte sur le pH: valeur actuelle ${sensorValues.pH} (seuil ${thresholds.pH_min}-${thresholds.ph_max})`);\n}\nif (sensorValues.temperature < thresholds.temp_min || sensorValues.temperature > thresholds.temp_max) {\n    messages.push(`Alerte sur la Température: valeur actuelle ${sensorValues.temperature} (seuil ${thresholds.temp_min}-${thresholds.temp_max})`);\n}\nif (sensorValues.turbidity < thresholds.turbidity_min || sensorValues.turbidity > thresholds.turbidity_max) {\n    messages.push(`Alerte sur la Turbidité: valeur actuelle ${sensorValues.turbidity} (seuil ${thresholds.turbidity_min}-${thresholds.turbidity_max})`);\n}\nif (sensorValues.tdsppm < thresholds.tdsppm_min || sensorValues.tdsppm > thresholds.tdsppm_max) {\n    messages.push(`Alerte sur le TDS: valeur actuelle ${sensorValues.ppm} (seuil ${thresholds.ppm_min}-${thresholds.ppm_max})`);\n}\n// Envoi du message si des alertes sont nécessaires\nif (messages.length > 0) {\n    msg.payload = messages.join('\\n');\n    return msg;\n} ",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 950,
+        "y": 780,
+        "wires": [
+            [
+                "c0c765dd3397faad",
+                "4f8712c26990c719"
+            ]
+        ]
+    },
+    {
+        "id": "c0c765dd3397faad",
+        "type": "debug",
+        "z": "8770ec772fee35ef",
+        "name": "Output",
+        "x": 1130,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "d76ce532e1aca557",
+        "type": "influxdb out",
+        "z": "8770ec772fee35ef",
+        "influxdb": "bc62f8bfd2cdb08c",
+        "name": "Watermonitoring_Data",
+        "measurement": "measurement",
+        "precision": "",
+        "retentionPolicy": "",
+        "database": "database",
+        "precisionV18FluxV20": "s",
+        "retentionPolicyV18Flux": "",
+        "org": "IDO",
+        "bucket": "WQMS",
+        "x": 580,
+        "y": 780,
+        "wires": []
+    },
+    {
+        "id": "4f8712c26990c719",
+        "type": "node-red-contrib-whatsapp-cmb-send-message",
+        "z": "8770ec772fee35ef",
+        "name": "send alert message",
+        "credtype": "account",
+        "account": "fa30704282cd765d",
+        "text": "payload",
+        "phonenumbervalue": "",
+        "apikeyvalue": "",
+        "apikeyinputtypemessage": "msg",
+        "phonenumberinputtypemessage": "msg",
+        "inputtypemessage": "msg",
+        "rejectssl": false,
+        "x": 1170,
+        "y": 820,
+        "wires": [
+            [
+                "d8d9c98795302449"
+            ]
+        ]
+    },
+    {
+        "id": "d8d9c98795302449",
+        "type": "debug",
+        "z": "8770ec772fee35ef",
+        "name": "debug 6",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1360,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "b7465de201cd8048",
+        "type": "influxdb in",
+        "z": "8770ec772fee35ef",
+        "influxdb": "7b87297883f10e8d",
+        "name": "influxQL",
+        "query": "from(bucket: \"WQMS\")\n  |> range(start: -30d)\n  |> filter(fn: (r) => r._measurement == \"measurement\")\n  |> filter(fn: (r) =>\n    r._field == \"ph\" or\n    r._field == \"tds\" or\n    r._field == \"temperature\" or\n    r._field == \"turbidity\"\n  )\n  |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\")\n  |> keep(columns: [\"_time\", \"ph\", \"tds\", \"temperature\", \"turbidity\"])\n  |> sort(columns: [\"_time\"], desc: true)\n  |> limit(n: 200)\n",
+        "rawOutput": false,
+        "precision": "",
+        "retentionPolicy": "",
+        "org": "IDO",
+        "x": 620,
+        "y": 1100,
+        "wires": [
+            [
+                "7576b30da9a62d7f",
+                "341820290ed89beb"
+            ]
+        ]
+    },
+    {
+        "id": "a33115938c83c151",
+        "type": "debug",
+        "z": "8770ec772fee35ef",
+        "name": "result_extract_data_csv_format_debug",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1630,
+        "y": 1100,
+        "wires": []
+    },
+    {
+        "id": "e373affa3b6c80b7",
+        "type": "file",
+        "z": "8770ec772fee35ef",
+        "name": "",
+        "filename": "/home/amine/Desktop/IDO/nodered_ai/Extract_csv/data.csv",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "false",
+        "encoding": "none",
+        "x": 1240,
+        "y": 1100,
+        "wires": [
+            [
+                "a33115938c83c151"
+            ]
+        ]
+    },
+    {
+        "id": "a931d9bb1e0ccbc1",
+        "type": "comment",
+        "z": "8770ec772fee35ef",
+        "name": "",
+        "info": "#**_InfluxDB Flux - Filter where field matches values**\n\nfrom(bucket: \"WQMS\")\n  |> range(start: -30d)\n  |> filter(fn: (r) => r._measurement == \"measurement\")\n  |> filter(fn: (r) =>\n    r._field == \"ph\" or\n    r._field == \"tds\" or\n    r._field == \"temperature\" or\n    r._field == \"turbidity\"\n  )\n  |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\")\n  |> keep(columns: [\"_time\", \"ph\", \"tds\", \"temperature\", \"turbidity\"])\n  |> sort(columns: [\"_time\"], desc: true)\n  |> limit(n: 200)\n\n\nReferences : \n\nhttps://discourse.nodered.org/t/generate-csv-file-from-influx-database/52605/4\n\nhttps://stackoverflow.com/questions/64363572/influxdb-flux-filter-where-field-matches-value#64397298",
+        "x": 620,
+        "y": 1140,
+        "wires": []
+    },
+    {
+        "id": "7576b30da9a62d7f",
+        "type": "csv",
+        "z": "8770ec772fee35ef",
+        "name": "Generate_CSV_file_from_InfluxDB",
+        "spec": "rfc",
+        "sep": ",",
+        "hdrin": true,
+        "hdrout": "once",
+        "multi": "one",
+        "ret": "\\r",
+        "temp": "_time,ph,tds,temperature,turbidity,type_fish",
+        "skip": "1",
+        "strings": true,
+        "include_empty_strings": false,
+        "include_null_values": true,
+        "x": 860,
+        "y": 1100,
+        "wires": [
+            [
+                "e373affa3b6c80b7"
+            ]
+        ]
+    },
+    {
+        "id": "128cad4ae48bbe93",
+        "type": "mqtt in",
+        "z": "8770ec772fee35ef",
+        "name": "MQTT_wqms_realtime_data_sub",
+        "topic": "WATERMONITORING/OWMS-Physical",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "deae82cb.c94f5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 210,
+        "y": 420,
+        "wires": [
+            [
+                "a4d1efeeeae10265",
+                "476bf7f7537d8351",
+                "58479029475db672",
+                "9c31b8d8f8801be9",
+                "d76ce532e1aca557",
+                "50d6a53ab1cab3f7"
+            ]
+        ]
+    },
+    {
+        "id": "a4d1efeeeae10265",
+        "type": "function",
+        "z": "8770ec772fee35ef",
+        "name": "function_Turbidity",
+        "func": "\nreturn {payload: msg.payload.turbidity};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 570,
+        "y": 660,
+        "wires": [
+            [
+                "156db4e9dd1e92ca",
+                "2ac09c143f7bcafe"
+            ]
+        ]
+    },
+    {
+        "id": "476bf7f7537d8351",
+        "type": "function",
+        "z": "8770ec772fee35ef",
+        "name": "function_TDS",
+        "func": "\nreturn {payload: msg.payload.tds};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 560,
+        "y": 520,
+        "wires": [
+            [
+                "ef411846f3cc171f",
+                "4561c2482743b5ac"
+            ]
+        ]
+    },
+    {
+        "id": "58479029475db672",
+        "type": "function",
+        "z": "8770ec772fee35ef",
+        "name": "function_Temperature",
+        "func": "\nreturn {payload: msg.payload.temperature};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 580,
+        "y": 400,
+        "wires": [
+            [
+                "63febb3df6796a45",
+                "31c21c67eb4c33b9"
+            ]
+        ]
+    },
+    {
+        "id": "9c31b8d8f8801be9",
+        "type": "function",
+        "z": "8770ec772fee35ef",
+        "name": "function_pH",
+        "func": "\nreturn {payload: msg.payload.ph};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 240,
+        "wires": [
+            [
+                "6499d66e5c212be8",
+                "636354f0b1d50e46"
+            ]
+        ]
+    },
+    {
+        "id": "f5dd2fb46bf4eeab",
+        "type": "mqtt out",
+        "z": "8770ec772fee35ef",
+        "d": true,
+        "name": "MQTT_wqms_simulate_data_pub",
+        "topic": "WATERMONITORING/OWMS-Physical",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "deae82cb.c94f5",
+        "x": 900,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "1a4f2ad950984654",
+        "type": "ui_switch",
+        "z": "8770ec772fee35ef",
+        "name": "",
+        "label": "<div class=\"city\"><h3>Extraction de données (.csv).</h3></div> ",
+        "tooltip": "",
+        "group": "f8d247ba6b8855e7",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 290,
+        "y": 1100,
+        "wires": [
+            [
+                "b7465de201cd8048"
+            ]
+        ]
+    },
+    {
+        "id": "04aae19e562647c7",
+        "type": "inject",
+        "z": "8770ec772fee35ef",
+        "name": "Inject sample classification input",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"mode\":\"classification\",\"input\":{\"ph\":4.5,\"temperature\":27.8,\"tds\":400,\"turbidity\":0.5}}",
+        "payloadType": "json",
+        "x": 550,
+        "y": 1480,
+        "wires": [
+            [
+                "ed51af37bb8a943e"
+            ]
+        ]
+    },
+    {
+        "id": "fc0ac8554caa4fb1",
+        "type": "inject",
+        "z": "8770ec772fee35ef",
+        "name": "Inject sample regression input",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"mode\":\"regression\",\"input\":{\"ph\":7.2,\"tds\":420,\"turbidity\":0.6}}",
+        "payloadType": "json",
+        "x": 560,
+        "y": 1740,
+        "wires": [
+            [
+                "ed51af37bb8a943e"
+            ]
+        ]
+    },
+    {
+        "id": "ed51af37bb8a943e",
+        "type": "function",
+        "z": "8770ec772fee35ef",
+        "name": "to JSON string (for exec)",
+        "func": "\nmsg.payload = JSON.stringify(msg.payload);\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 890,
+        "y": 1600,
+        "wires": [
+            [
+                "7ec78fe8a7e9d08b"
+            ]
+        ]
+    },
+    {
+        "id": "7ec78fe8a7e9d08b",
+        "type": "exec",
+        "z": "8770ec772fee35ef",
+        "command": "/home/amine/myenv/bin/python /home/amine/Desktop/IDO/nodered_ai/nodered_ai_models.py predict",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "true",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Call Python AI script",
+        "x": 1120,
+        "y": 1600,
+        "wires": [
+            [
+                "ddd856cdd6b5c0f0",
+                "ca0d730c68d0b4f3"
+            ],
+            [
+                "0c317c4ed5f7c934"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "ca0d730c68d0b4f3",
+        "type": "function",
+        "z": "8770ec772fee35ef",
+        "name": "parse stdout JSON",
+        "func": "try {\n    var out = JSON.parse(msg.payload);\n    msg.ai = out;\n    msg.payload = out;\n    return msg;\n} catch(e) {\n    node.error(\"Invalid JSON from python: \" + msg.payload);\n    return null;\n}",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1370,
+        "y": 1600,
+        "wires": [
+            [
+                "dc7e244eb68a2816"
+            ]
+        ]
+    },
+    {
+        "id": "0c317c4ed5f7c934",
+        "type": "debug",
+        "z": "8770ec772fee35ef",
+        "name": "debug_Regression",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1350,
+        "y": 1680,
+        "wires": []
+    },
+    {
+        "id": "ddd856cdd6b5c0f0",
+        "type": "debug",
+        "z": "8770ec772fee35ef",
+        "name": "debug_Classification",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1340,
+        "y": 1500,
+        "wires": []
+    },
+    {
+        "id": "dc7e244eb68a2816",
+        "type": "function",
+        "z": "8770ec772fee35ef",
+        "name": "praparing data",
+        "func": "// msg.payload vient du \"parse stdout JSON\"\n// Exemple classification:\n// { mode:\"classification\", input:{...}, predicted_fish:\"Tilapia\" }\n// Exemple regression:\n// { mode:\"regression\", input:{...}, predicted_temperature:25, predicted_humidity:50 }\n\nconst p = msg.payload || {};\nconst input = p.input || {};\n\nmsg.ui = {\n  mode: p.mode || \"unknown\",\n  time: new Date().toLocaleString(),\n  // classification\n  fish: p.predicted_fish ?? null,\n  // regression\n  temp: (p.predicted_temperature ?? null),\n  hum: (p.predicted_humidity ?? null),\n\n  // inputs\n  ph: input.ph ?? null,\n  temperature: input.temperature ?? null,\n  tds: input.tds ?? null,\n  turbidity: input.turbidity ?? null,\n};\n\nreturn msg;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1600,
+        "y": 1600,
+        "wires": [
+            [
+                "a3b22ecfc4b2252f"
+            ]
+        ]
+    },
+    {
+        "id": "a3b22ecfc4b2252f",
+        "type": "ui_template",
+        "z": "8770ec772fee35ef",
+        "group": "967efad06d2d8b46",
+        "name": "",
+        "order": 1,
+        "width": 15,
+        "height": 14,
+        "format": "<div class=\"wrap\">\n  <!-- ===== Prediction Card ===== -->\n  <div class=\"card\">\n    <div class=\"row\">\n      <div class=\"title\">AI Prediction</div>\n      <div class=\"chip\">{{vm.mode || 'unknown'}}</div>\n    </div>\n    <div class=\"sub\">{{vm.time || ''}}</div>\n\n    <div class=\"grid\">\n      <div class=\"box\" ng-if=\"vm.mode === 'classification'\">\n        <div class=\"label\">Predicted fish</div>\n        <div class=\"value\">{{vm.fish || '-'}}</div>\n      </div>\n\n      <div class=\"box\" ng-if=\"vm.mode === 'regression'\">\n        <div class=\"label\">Predicted temperature</div>\n        <div class=\"value\">{{(vm.predTemp !== null) ? (vm.predTemp | number:1) : '-'}} °C</div>\n      </div>\n\n      <div class=\"box\" ng-if=\"vm.mode === 'regression'\">\n        <div class=\"label\">Predicted humidity</div>\n        <div class=\"value\">{{(vm.predHum !== null) ? (vm.predHum | number:1) : '-'}} %</div>\n      </div>\n    </div>\n\n    <hr/>\n\n    <div class=\"section-title\">Inputs</div>\n    <div class=\"inputs\">\n      <div><b>pH:</b> {{vm.ph}}</div>\n      <div><b>Temperature:</b> {{vm.temperature}}</div>\n      <div><b>TDS:</b> {{vm.tds}}</div>\n      <div><b>Turbidity:</b> {{vm.turbidity}}</div>\n    </div>\n  </div>\n\n  <!-- ===== Charts Row (side by side) ===== -->\n  <div class=\"charts-row\">\n    <div class=\"card\">\n      <div class=\"row\">\n        <div class=\"title\">Sensors (pH / Temp / Turbidity)</div>\n        <div class=\"sub2\">Last {{maxPoints}} points</div>\n      </div>\n      <canvas id=\"chartSensors\" height=\"140\"></canvas>\n    </div>\n\n    <div class=\"card\">\n      <div class=\"row\">\n        <div class=\"title\">TDS</div>\n        <div class=\"sub2\">Separate scale</div>\n      </div>\n      <canvas id=\"chartTds\" height=\"140\"></canvas>\n    </div>\n  </div>\n\n  <!-- ===== History Table ===== -->\n  <div class=\"card\">\n    <div class=\"row\">\n      <div class=\"title\">History</div>\n      <div class=\"sub2\">Last {{historyLimit}} results</div>\n    </div>\n\n    <table class=\"tbl\">\n      <thead>\n        <tr>\n          <th>Time</th>\n          <th>Mode</th>\n          <th>Prediction</th>\n          <th>pH</th>\n          <th>Temp</th>\n          <th>TDS</th>\n          <th>Turb.</th>\n        </tr>\n      </thead>\n      <tbody>\n        <tr ng-repeat=\"r in history\">\n          <td>{{r.time}}</td>\n          <td>{{r.mode}}</td>\n          <td>{{r.pred}}</td>\n          <td>{{r.ph}}</td>\n          <td>{{r.temperature}}</td>\n          <td>{{r.tds}}</td>\n          <td>{{r.turbidity}}</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n</div>\n\n<!-- Chart.js (online). If offline, replace with local file, e.g. /chart.umd.min.js -->\n<script src=\"https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js\"></script>\n\n<script>\n(function(scope){\n  // ===== Settings =====\n  scope.maxPoints = 30;\n  scope.historyLimit = 20;\n\n  // ===== State =====\n  scope.vm = {};\n  scope.history = [];\n\n  let chartsReady = false;\n  let chSensors, chTds;\n\n  // Buffers shared labels\n  const labels = [];\n  const dataPH = [];\n  const dataTemp = [];\n  const dataTurb = [];\n  const dataTDS = [];\n\n  function nowLabel(){\n    const d = new Date();\n    return d.toLocaleTimeString();\n  }\n\n  function pushLimited(arr, v, limit){\n    arr.push(v);\n    while(arr.length > limit) arr.shift();\n  }\n\n  function initCharts(){\n    if (chartsReady) return;\n    if (!window.Chart) return;\n\n    const ctx1 = document.getElementById('chartSensors');\n    const ctx2 = document.getElementById('chartTds');\n    if (!ctx1 || !ctx2) return;\n\n    chSensors = new Chart(ctx1, {\n      type: 'line',\n      data: {\n        labels,\n        datasets: [\n          { label: 'pH', data: dataPH, tension: 0.25 },\n          { label: 'Temperature', data: dataTemp, tension: 0.25 },\n          { label: 'Turbidity', data: dataTurb, tension: 0.25 }\n        ]\n      },\n      options: {\n        responsive: true,\n        animation: false,\n        plugins: { legend: { display: true } },\n        scales: { y: { beginAtZero: false } }\n      }\n    });\n\n    chTds = new Chart(ctx2, {\n      type: 'line',\n      data: {\n        labels,\n        datasets: [\n          { label: 'TDS', data: dataTDS, tension: 0.25 }\n        ]\n      },\n      options: {\n        responsive: true,\n        animation: false,\n        plugins: { legend: { display: true } },\n        scales: { y: { beginAtZero: false } }\n      }\n    });\n\n    chartsReady = true;\n  }\n\n  function refreshCharts(){\n    if (!chartsReady) return;\n    chSensors.update('none');\n    chTds.update('none');\n  }\n\n  // Try init a few times (dashboard renders async)\n  const tryInit = setInterval(() => {\n    initCharts();\n    if (chartsReady) clearInterval(tryInit);\n  }, 300);\n\n  scope.$watch('msg', function(msg){\n    if(!msg || !msg.payload) return;\n    initCharts();\n\n    const p = msg.payload || {};\n    const input = p.input || {};\n\n    // ViewModel for cards\n    scope.vm = {\n      mode: p.mode || 'unknown',\n      time: new Date().toLocaleString(),\n      fish: p.predicted_fish ?? null,\n      predTemp: (p.predicted_temperature ?? null),\n      predHum: (p.predicted_humidity ?? null),\n      ph: (input.ph ?? null),\n      temperature: (input.temperature ?? null),\n      tds: (input.tds ?? null),\n      turbidity: (input.turbidity ?? null),\n    };\n\n    // Push to history table\n    const predTxt = (scope.vm.mode === 'classification')\n      ? (scope.vm.fish ?? '-')\n      : `T:${(scope.vm.predTemp ?? '-')} H:${(scope.vm.predHum ?? '-')}`;\n\n    scope.history.unshift({\n      time: new Date().toLocaleTimeString(),\n      mode: scope.vm.mode,\n      pred: predTxt,\n      ph: scope.vm.ph,\n      temperature: scope.vm.temperature,\n      tds: scope.vm.tds,\n      turbidity: scope.vm.turbidity\n    });\n    while(scope.history.length > scope.historyLimit) scope.history.pop();\n\n    // Update chart buffers\n    const lbl = nowLabel();\n    pushLimited(labels, lbl, scope.maxPoints);\n\n    pushLimited(dataPH, Number(scope.vm.ph), scope.maxPoints);\n    pushLimited(dataTemp, Number(scope.vm.temperature), scope.maxPoints);\n    pushLimited(dataTurb, Number(scope.vm.turbidity), scope.maxPoints);\n    pushLimited(dataTDS, Number(scope.vm.tds), scope.maxPoints);\n\n    refreshCharts();\n  });\n\n})(scope);\n</script>\n\n<style>\n.wrap{display:grid;gap:12px;}\n.card{\n  padding:14px;border-radius:14px;\n  background:#111827;color:#E5E7EB;\n  box-shadow:0 8px 24px rgba(0,0,0,.25);\n}\n.row{display:flex;justify-content:space-between;align-items:center;}\n.title{font-size:16px;font-weight:800;}\n.sub{margin-top:6px;color:#9CA3AF;font-size:12px;}\n.sub2{color:#9CA3AF;font-size:12px;}\n.chip{\n  font-size:12px;padding:6px 10px;border-radius:999px;\n  background:#1F2937;border:1px solid rgba(255,255,255,.08);\n}\n.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px;}\n.box{padding:10px;border-radius:12px;background:#0B1220;border:1px solid rgba(255,255,255,.06);}\n.label{font-size:15px;color:#9CA3AF;}\n.value{font-size:40px;font-weight:900;margin-top:4px;}\n.section-title{margin-top:10px;font-size:16px;color:#9CA3AF;font-weight:800;}\n.inputs{margin-top:10px;display:grid;gap:6px;font-size:20px;}\nhr{border:0;border-top:1px solid rgba(255,255,255,.08);margin:12px 0;}\n\n.charts-row{\n  display:grid;\n  grid-template-columns: 2fr 1fr; /* Sensors bigger than TDS */\n  gap:12px;\n}\n@media (max-width: 900px){\n  .charts-row{ grid-template-columns: 1fr; }\n}\n\n.tbl{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px;}\n.tbl th,.tbl td{border-bottom:1px solid rgba(255,255,255,.08);padding:6px 6px;text-align:left;}\n.tbl th{color:#9CA3AF;font-weight:800;}\n</style>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1780,
+        "y": 1600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7114477f33c09fbc",
+        "type": "inject",
+        "z": "8770ec772fee35ef",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 500,
+        "y": 1000,
+        "wires": [
+            [
+                "b7465de201cd8048"
+            ]
+        ]
+    },
+    {
+        "id": "341820290ed89beb",
+        "type": "debug",
+        "z": "8770ec772fee35ef",
+        "name": "result_query_extract_data_from_influxDB_with_influxQL_debug",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1010,
+        "y": 1000,
+        "wires": []
+    },
+    {
+        "id": "3ded985dde6bd769",
+        "type": "inject",
+        "z": "8770ec772fee35ef",
+        "name": "Train",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 1340,
+        "wires": [
+            [
+                "3929a3021e465945"
+            ]
+        ]
+    },
+    {
+        "id": "3929a3021e465945",
+        "type": "exec",
+        "z": "8770ec772fee35ef",
+        "command": "/home/amine/myenv/bin/python /home/amine/Desktop/IDO/nodered_ai/train_model.py",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "true",
+        "timer": "",
+        "winHide": false,
+        "oldrc": false,
+        "name": "Script for training",
+        "x": 430,
+        "y": 1340,
+        "wires": [
+            [
+                "16fd9a4781c61200"
+            ],
+            [
+                "b5cab77ce7e0828a"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "16fd9a4781c61200",
+        "type": "debug",
+        "z": "8770ec772fee35ef",
+        "name": "debug 11",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 820,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "b5cab77ce7e0828a",
+        "type": "debug",
+        "z": "8770ec772fee35ef",
+        "name": "debug 12",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 820,
+        "y": 1340,
+        "wires": []
+    },
+    {
+        "id": "fd39e5c28ec33eeb",
+        "type": "function",
+        "z": "8770ec772fee35ef",
+        "d": true,
+        "name": "data_sensors_simulated_values_function",
+        "func": "// function rand(min, max) {\n//     return min + Math.random() * (max - min);\n// }\n\n// function noise(n) {\n//     return (Math.random() - 0.5) * n; // petit bruit\n// }\n\n// // 1) Générer des inputs capteurs\n// let ph = rand(6.0, 9.0);\n// let tds = rand(80, 800);\n// let turbidity = rand(0.1, 2.0);\n\n// // 2) Générer température et humidité LOGIQUES (liées aux inputs)\n// let temperature = 18 + (tds / 100) + noise(2);        // ~ 18..30+\n// let humidity = 40 + (turbidity * 15) + noise(5);      // ~ 40..80+\n\n// // limiter valeurs réalistes\n// temperature = Math.max(10, Math.min(35, temperature));\n// humidity = Math.max(20, Math.min(90, humidity));\n\n// // 3) Déduire type_fish logiquement\n// let type_fish = \"Tilapia\";\n\n// if (temperature < 20 && turbidity < 0.7) {\n//     type_fish = \"Trout\";\n// } else if (turbidity > 1.2 || temperature > 28) {\n//     type_fish = \"Catfish\";\n// } else {\n//     type_fish = \"Tilapia\";\n// }\n\n// // arrondir\n// ph = +ph.toFixed(2);\n// tds = +tds.toFixed(0);\n// turbidity = +turbidity.toFixed(2);\n// temperature = +temperature.toFixed(2);\n// humidity = +humidity.toFixed(2);\n\n// msg.payload = {\n//     ph,\n//     temperature,\n//     humidity,\n//     tds,\n//     turbidity,\n//     type_fish\n// };\n\n// return msg;\n\nfunction rand(min, max) {\n    return min + Math.random() * (max - min);\n}\nfunction noise(n) {\n    return (Math.random() - 0.5) * n;\n}\n\n// Inputs capteurs\nlet ph = rand(6.0, 9.0);\nlet tds = rand(80, 800);\nlet turbidity = rand(0.1, 2.0);\n\n// Outputs logiques (liées aux inputs)\nlet temperature = 16 + (tds / 120) + noise(2);      // ~16..35\nlet humidity = 40 + (turbidity * 18) + noise(6);    // ~40..90\n\n// clamp réaliste\ntemperature = Math.max(10, Math.min(35, temperature));\nhumidity = Math.max(20, Math.min(90, humidity));\n\n// type_fish logique\nlet type_fish = \"Tilapia\";\nif (temperature < 20 && turbidity < 0.7) {\n    type_fish = \"Trout\";\n} else if (turbidity > 1.2 || temperature > 28) {\n    type_fish = \"Catfish\";\n}\n\n// arrondir\nph = +ph.toFixed(2);\ntds = +tds.toFixed(0);\nturbidity = +turbidity.toFixed(2);\ntemperature = +temperature.toFixed(2);\nhumidity = +humidity.toFixed(2);\n\nmsg.payload = { ph, temperature, humidity, tds, turbidity, type_fish };\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 480,
+        "y": 60,
+        "wires": [
+            [
+                "f5dd2fb46bf4eeab"
+            ]
+        ]
+    },
+    {
+        "id": "99ed59e45a2e1519",
+        "type": "inject",
+        "z": "8770ec772fee35ef",
+        "d": true,
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "30",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 180,
+        "y": 60,
+        "wires": [
+            [
+                "fd39e5c28ec33eeb"
+            ]
+        ]
+    },
+    {
+        "id": "50d6a53ab1cab3f7",
+        "type": "debug",
+        "z": "8770ec772fee35ef",
+        "name": "MQTT_wqms_realtime_data_sub_debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 640,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "f2a3cdf8c7744baf",
+        "type": "function",
+        "z": "8770ec772fee35ef",
+        "name": "form_values_to_classification/regression",
+        "func": "// Obtenir les données du formulaire\nlet ph_min = msg.payload.pH_min;\nlet ph_max = msg.payload.pH_max;\n\nlet temp_min = msg.payload.temp_min;\nlet temp_max = msg.payload.temp_max;\n\nlet turb_min = msg.payload.turb_min;\nlet turb_max = msg.payload.turb_max;\n\nlet tds_min = msg.payload.tds_min;\nlet tds_max = msg.payload.tds_max;\n\n\n// Stocker dans le contexte global\nif (ph_min) { flow.set(\"ph_min\", ph_min); }\nif (ph_max) { flow.set(\"ph_max\", ph_max); }\nif (temp_min) { flow.set(\"temp_min\", temp_min);}\nif (temp_max) { flow.set(\"temp_max\", temp_max);}\nif (turb_min) { flow.set(\"turb_min\", turb_min);}\nif (turb_max) { flow.set(\"turb_max\", turb_max);}\nif (tds_min) { flow.set(\"tds_min\", tds_min);}\nif (tds_max) { flow.set(\"tds_max\", tds_max);}\n\n\n\n// Calcul des moyennes (seulement si min ET max existent)\nconst ph_avg = (ph_min + ph_max) / 2;\nconst temp_avg = (temp_min + temp_max) / 2;\nconst turb_avg = (turb_min + turb_max) / 2;\nconst tds_avg = (tds_min + tds_max) / 2;\n\n\n\n// (optionnel) stocker aussi les moyennes\nif (ph_avg) flow.set(\"ph_avg\", ph_avg);\nif (temp_avg) flow.set(\"temp_avg\", temp_avg);\nif (turb_avg) flow.set(\"turb_avg\", turb_avg);\nif (tds_avg) flow.set(\"tds_avg\", tds_avg);\n\n// Payload de sortie\nmsg.payload.form_values = {\n    ph_avg,\n    temp_avg,\n    turb_avg,\n    tds_avg\n};\n\nif (msg.payload.classification == true)\n    msg.payload = {\n        \"mode\": \"classification\",\n        \"input\": {\n            \"ph\": msg.payload.form_values.ph_avg,\n            \"temperature\": msg.payload.form_values.temp_avg,\n            \"tds\": msg.payload.form_values.tds_avg,\n            \"turbidity\": msg.payload.form_values.turb_avg\n        }\n    }\nelse if (msg.payload.regression == true)\n    msg.payload = {\n        \"mode\": \"regression\",\n        \"input\": {\n            \"ph\": msg.payload.form_values.ph_avg,\n            \"tds\": msg.payload.form_values.tds_avg,\n            \"turbidity\": msg.payload.form_values.turb_avg\n        }\n    }\n\nreturn msg;\n\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 560,
+        "y": 1600,
+        "wires": [
+            [
+                "9dfa3cd635586736",
+                "ed51af37bb8a943e"
+            ]
+        ]
+    },
+    {
+        "id": "91171f0d.436b4",
+        "type": "ui_group",
+        "name": "Temperature",
+        "tab": "91f615e.4a735e8",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "bd892d58.1aada",
+        "type": "ui_group",
+        "name": "Turbidity",
+        "tab": "91f615e.4a735e8",
+        "order": 3,
+        "disp": true,
+        "width": 6,
+        "collapse": false
+    },
+    {
+        "id": "6fa65f58.e3c1a",
+        "type": "ui_group",
+        "name": "pH",
+        "tab": "91f615e.4a735e8",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "b87fd63d.e2a778",
+        "type": "ui_group",
+        "name": "TDs",
+        "tab": "91f615e.4a735e8",
+        "order": 4,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "93354564e9137320",
+        "type": "ui_group",
+        "name": "Système de recommandation pour la pisciculture",
+        "tab": "bc5eaba1d61cea86",
+        "order": 1,
+        "disp": true,
+        "width": 12,
+        "collapse": true,
+        "className": ""
+    },
+    {
+        "id": "bc62f8bfd2cdb08c",
+        "type": "influxdb",
+        "hostname": "127.0.0.1",
+        "port": 8086,
+        "protocol": "http",
+        "database": "database",
+        "name": "",
+        "usetls": false,
+        "tls": "",
+        "influxdbVersion": "2.0",
+        "url": "http://localhost:8086",
+        "timeout": 10,
+        "rejectUnauthorized": true
+    },
+    {
+        "id": "fa30704282cd765d",
+        "type": "node-red-contrib-whatsapp-cmb-account",
+        "name": "christophehonvo"
+    },
+    {
+        "id": "7b87297883f10e8d",
+        "type": "influxdb",
+        "hostname": "192.168.20.167",
+        "port": 8086,
+        "protocol": "http",
+        "database": "iot_data",
+        "name": "",
+        "usetls": false,
+        "tls": "",
+        "influxdbVersion": "2.0",
+        "url": "http://localhost:8086",
+        "timeout": 10,
+        "rejectUnauthorized": true
+    },
+    {
+        "id": "deae82cb.c94f5",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "compatmode": false,
+        "protocolVersion": 4,
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "f8d247ba6b8855e7",
+        "type": "ui_group",
+        "name": "Extraction",
+        "tab": "91f615e.4a735e8",
+        "order": 5,
+        "disp": true,
+        "width": 12,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "967efad06d2d8b46",
+        "type": "ui_group",
+        "name": "Résultat des prédictions et des recommandations du système",
+        "tab": "738aa81463e9bafb",
+        "order": 1,
+        "disp": true,
+        "width": 15,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "91f615e.4a735e8",
+        "type": "ui_tab",
+        "name": "WQMS_physico_chemical",
+        "icon": "dashboard",
+        "order": 7,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "bc5eaba1d61cea86",
+        "type": "ui_tab",
+        "name": "WQMS_predict_recommendation_system",
+        "icon": "dashboard",
+        "order": 8,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "738aa81463e9bafb",
+        "type": "ui_tab",
+        "name": "WQMS_result_recommendation_system",
+        "icon": "dashboard",
+        "order": 9,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "2e5fe5c93a062d40",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-contrib-influxdb": "0.7.0",
+            "node-red-contrib-whatsapp-cmb": "1.0.3"
+        }
+    }
+]
